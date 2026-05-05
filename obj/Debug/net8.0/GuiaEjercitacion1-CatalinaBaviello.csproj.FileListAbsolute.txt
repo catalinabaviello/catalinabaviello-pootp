@@ -1,0 +1,14 @@
+C:\Users\catab\OneDrive\Desktop\diseño web\GuiaEjercitacion1-CatalinaBaviello\GuiaEjercitacion1-CatalinaBaviello\obj\Debug\net8.0\GuiaEjercitacion1-CatalinaBaviello.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\catab\OneDrive\Desktop\diseño web\GuiaEjercitacion1-CatalinaBaviello\GuiaEjercitacion1-CatalinaBaviello\obj\Debug\net8.0\GuiaEjercitacion1-CatalinaBaviello.AssemblyInfoInputs.cache
+C:\Users\catab\OneDrive\Desktop\diseño web\GuiaEjercitacion1-CatalinaBaviello\GuiaEjercitacion1-CatalinaBaviello\obj\Debug\net8.0\GuiaEjercitacion1-CatalinaBaviello.AssemblyInfo.cs
+C:\Users\catab\OneDrive\Desktop\diseño web\GuiaEjercitacion1-CatalinaBaviello\GuiaEjercitacion1-CatalinaBaviello\obj\Debug\net8.0\GuiaEjercitacion1-CatalinaBaviello.csproj.CoreCompileInputs.cache
+C:\Users\catab\OneDrive\Desktop\diseño web\GuiaEjercitacion1-CatalinaBaviello\GuiaEjercitacion1-CatalinaBaviello\bin\Debug\net8.0\GuiaEjercitacion1-CatalinaBaviello.exe
+C:\Users\catab\OneDrive\Desktop\diseño web\GuiaEjercitacion1-CatalinaBaviello\GuiaEjercitacion1-CatalinaBaviello\bin\Debug\net8.0\GuiaEjercitacion1-CatalinaBaviello.deps.json
+C:\Users\catab\OneDrive\Desktop\diseño web\GuiaEjercitacion1-CatalinaBaviello\GuiaEjercitacion1-CatalinaBaviello\bin\Debug\net8.0\GuiaEjercitacion1-CatalinaBaviello.runtimeconfig.json
+C:\Users\catab\OneDrive\Desktop\diseño web\GuiaEjercitacion1-CatalinaBaviello\GuiaEjercitacion1-CatalinaBaviello\bin\Debug\net8.0\GuiaEjercitacion1-CatalinaBaviello.dll
+C:\Users\catab\OneDrive\Desktop\diseño web\GuiaEjercitacion1-CatalinaBaviello\GuiaEjercitacion1-CatalinaBaviello\bin\Debug\net8.0\GuiaEjercitacion1-CatalinaBaviello.pdb
+C:\Users\catab\OneDrive\Desktop\diseño web\GuiaEjercitacion1-CatalinaBaviello\GuiaEjercitacion1-CatalinaBaviello\obj\Debug\net8.0\GuiaEjercitacion1-CatalinaBaviello.dll
+C:\Users\catab\OneDrive\Desktop\diseño web\GuiaEjercitacion1-CatalinaBaviello\GuiaEjercitacion1-CatalinaBaviello\obj\Debug\net8.0\refint\GuiaEjercitacion1-CatalinaBaviello.dll
+C:\Users\catab\OneDrive\Desktop\diseño web\GuiaEjercitacion1-CatalinaBaviello\GuiaEjercitacion1-CatalinaBaviello\obj\Debug\net8.0\GuiaEjercitacion1-CatalinaBaviello.pdb
+C:\Users\catab\OneDrive\Desktop\diseño web\GuiaEjercitacion1-CatalinaBaviello\GuiaEjercitacion1-CatalinaBaviello\obj\Debug\net8.0\GuiaEjercitacion1-CatalinaBaviello.genruntimeconfig.cache
+C:\Users\catab\OneDrive\Desktop\diseño web\GuiaEjercitacion1-CatalinaBaviello\GuiaEjercitacion1-CatalinaBaviello\obj\Debug\net8.0\ref\GuiaEjercitacion1-CatalinaBaviello.dll

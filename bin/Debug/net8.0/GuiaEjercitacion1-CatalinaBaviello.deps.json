@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "GuiaEjercitacion1-CatalinaBaviello/1.0.0": {
+        "runtime": {
+          "GuiaEjercitacion1-CatalinaBaviello.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GuiaEjercitacion1-CatalinaBaviello/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
